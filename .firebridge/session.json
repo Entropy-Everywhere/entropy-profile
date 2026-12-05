@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "pid": 22948,
+  "transport": "streamable-http",
+  "url": "http://127.0.0.1:53171/mcp",
+  "sessionToken": "b07fef387d51cdfb5fd04af3135dca583fac0f3d9a121eaf6d1771c0ecf804e4",
+  "workspaceFolders": [
+    "c:\\Users\\hayle\\OneDrive\\Desktop\\Websites\\entropy-profile"
+  ],
+  "createdAt": "2026-12-05T00:14:17.368Z"
+}
